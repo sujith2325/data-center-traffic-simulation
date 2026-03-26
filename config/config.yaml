@@ -1,0 +1,15 @@
+network:
+  switches: 2
+  hosts: 4
+
+traffic:
+  packets: 100
+  min_load: 10
+  max_load: 120
+
+congestion:
+  threshold: 70
+
+analysis:
+  save_csv: true
+  graph: true
